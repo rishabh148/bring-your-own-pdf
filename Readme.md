@@ -32,5 +32,5 @@ Before running this application, ensure you have the following:
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
-cd your-repo-name
+git clone [https://github.com/rishabh148/bring-your-own-pdf.git](https://github.com/rishabh148/bring-your-own-pdf.git)
+cd bring-your-own-pdf.git
