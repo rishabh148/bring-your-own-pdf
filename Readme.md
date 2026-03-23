@@ -8,7 +8,7 @@ It leverages **Groq** for lightning-fast inference using the **Llama 3** model, 
 
 * **Bring Your Own Data:** An intuitive drag-and-drop UI to upload multiple PDF documents directly in the browser.
 * **100% Free Cloud Embeddings:** Uses the Hugging Face Inference API (`all-MiniLM-L6-v2`) to generate document vectors in the cloud at zero cost.
-* **Lightning-Fast Inference:** Powered by ChatGroq (`Llama3-8b-8192`) for incredibly fast and accurate conversational responses.
+* **Lightning-Fast Inference:** Powered by ChatGroq (`llama-3.1-8b-instant`) for incredibly fast and accurate conversational responses.
 * **Smart Text Chunking:** Uses LangChain's `RecursiveCharacterTextSplitter` to break down large PDFs into digestible context windows.
 * **Source Transparency:** Includes an expandable section that displays the exact document chunks used to generate the LLM's answer.
 
